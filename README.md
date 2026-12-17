@@ -10,6 +10,9 @@ edit siswa :
 <img width="1080" height="2160" alt="Screenshot_20261217_122306" src="https://github.com/user-attachments/assets/9a8ae4a6-0503-4a5f-a4b7-51a4b149c0c5" />
 hasil setelah di edit:
 <img width="1080" height="2160" alt="Screenshot_20261217_122337" src="https://github.com/user-attachments/assets/52145a54-4886-4d27-a9af-106685a7479e" />
+
+<img width="1365" height="734" alt="image" src="https://github.com/user-attachments/assets/4d97a971-6baf-44b6-9b3b-6a5fc979f1a6" />
+
 mau hapus data siswa:
 <img width="1080" height="2160" alt="Screenshot_20261217_122439" src="https://github.com/user-attachments/assets/b9c23ad7-654e-464f-a72f-0c0b5fbf3580" />
 data berhasil di hapus:
